@@ -43,6 +43,7 @@ set(MOZC_DICTIONARY_SRCS
     single_kanji_dictionary.cc
     system/codec.cc
     system/system_dictionary.cc
+    system/token_array.cc
     system/value_dictionary.cc
     user_dictionary.cc
     user_dictionary_util.cc
